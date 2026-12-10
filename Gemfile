@@ -1,6 +1,6 @@
 source 'https://rubygems.org'
 
-gem 'addressable'
+gem 'addressable', '>= 2.10.0'
 gem 'concurrent-ruby'
 gem 'pubnub'
 gem 'faraday'
